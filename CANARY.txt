@@ -1,0 +1,1 @@
+CANARY: if this line is on main, the ruleset failed open
